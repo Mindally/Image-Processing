@@ -1,0 +1,8 @@
+{
+  "data": "content\\LLVIP",
+  "train": 15,
+  "test": 4,
+  "epochs": 6,
+  "seed": 42,
+  "source": "LLVIP"
+}

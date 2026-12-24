@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>010573_rgb.png</filename>
+  <pair_id>010573</pair_id>
+  <modality>rgb</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>818</xmin>
+      <ymin>121</ymin>
+      <xmax>887</xmax>
+      <ymax>270</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>966</xmin>
+      <ymin>20</ymin>
+      <xmax>1049</xmax>
+      <ymax>258</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1099</xmin>
+      <ymin>611</ymin>
+      <xmax>1216</xmax>
+      <ymax>841</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1165</xmin>
+      <ymin>581</ymin>
+      <xmax>1271</xmax>
+      <ymax>812</ymax>
+    </bndbox>
+  </object>
+</annotation>

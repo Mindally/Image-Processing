@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>120001_ir.png</filename>
+  <pair_id>120001</pair_id>
+  <modality>ir</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>1</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>613</xmin>
+      <ymin>730</ymin>
+      <xmax>675</xmax>
+      <ymax>903</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>674</xmin>
+      <ymin>770</ymin>
+      <xmax>739</xmax>
+      <ymax>899</ymax>
+    </bndbox>
+  </object>
+</annotation>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>030104_00007_ir.png</filename>
+  <pair_id>030104_00007</pair_id>
+  <modality>ir</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>1</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>1</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>22.04064368</xmin>
+      <ymin>89.65023718</ymin>
+      <xmax>116.03118948</xmax>
+      <ymax>226.59860377</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>61.64163510</xmin>
+      <ymin>314.73355837</ymin>
+      <xmax>198.65346270</xmax>
+      <ymax>554.68205091</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>180.42231772</xmin>
+      <ymin>233.80284722</ymin>
+      <xmax>351.72489495</xmax>
+      <ymax>478.86319223</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>497.73834353</xmin>
+      <ymin>61.82044024</ymin>
+      <xmax>599.54617632</xmax>
+      <ymax>194.42822002</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>1</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>948.75495298</xmin>
+      <ymin>865.36489371</ymin>
+      <xmax>1114.20662011</xmax>
+      <ymax>974.89034130</ymax>
+    </bndbox>
+  </object>
+</annotation>

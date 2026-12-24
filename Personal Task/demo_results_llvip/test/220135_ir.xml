@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>220135_ir.png</filename>
+  <pair_id>220135</pair_id>
+  <modality>ir</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>1</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>865</xmin>
+      <ymin>705</ymin>
+      <xmax>990</xmax>
+      <ymax>1000</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>1</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1002</xmin>
+      <ymin>712</ymin>
+      <xmax>1097</xmax>
+      <ymax>1024</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>1</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1084</xmin>
+      <ymin>793</ymin>
+      <xmax>1196</xmax>
+      <ymax>1024</ymax>
+    </bndbox>
+  </object>
+</annotation>

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "class_name": "GaussianNoise",
+    "modalities": "both",
+    "defaults": "RGB sigma 3..12, IR 1..4",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 2,
+    "class_name": "Rayleigh",
+    "modalities": "ir",
+    "defaults": "scale 2..10",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 3,
+    "class_name": "Exponential",
+    "modalities": "ir",
+    "defaults": "scale 5..15",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 4,
+    "class_name": "Mean",
+    "modalities": "both",
+    "defaults": "3x3",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 5,
+    "class_name": "GaussianBlur",
+    "modalities": "both",
+    "defaults": "sigma 0.8..2.5",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 6,
+    "class_name": "Median",
+    "modalities": "both",
+    "defaults": "3x3",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 7,
+    "class_name": "CLAHE",
+    "modalities": "both",
+    "defaults": "8x8 tiles, clip 2",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 8,
+    "class_name": "ColorTransfer",
+    "modalities": "rgb",
+    "defaults": "mean lift 5..20, reference std",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 9,
+    "class_name": "YIQ",
+    "modalities": "rgb",
+    "defaults": "Y +0..40, I,Q x0.4..0.95",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 10,
+    "class_name": "GrayBinary",
+    "modalities": "rgb",
+    "defaults": "gray or Otsu",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 11,
+    "class_name": "RestoreColor",
+    "modalities": "rgb",
+    "defaults": "intensity + local mean 5x5, smooth 3x3",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 12,
+    "class_name": "Contours",
+    "modalities": "both",
+    "defaults": "Sobel or Prewitt, k 0.3..0.9",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 13,
+    "class_name": "Patch",
+    "modalities": "both",
+    "defaults": "48..128 px, feather 8 px, alpha 0.35..0.75",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 14,
+    "class_name": "Geometry",
+    "modalities": "both",
+    "defaults": "±12 deg, scale 0.8..1.2, shift ±10%, H/V, shear ±0.15, crop 75..95%",
+    "probability": 1,
+    "changes_boxes": true,
+    "deterministic_with_seed": true
+  },
+  {
+    "id": 15,
+    "class_name": "Bilateral",
+    "modalities": "both",
+    "defaults": "radius 3..7, sigma_s and sigma_r 10..50",
+    "probability": 1,
+    "changes_boxes": false,
+    "deterministic_with_seed": true
+  }
+]

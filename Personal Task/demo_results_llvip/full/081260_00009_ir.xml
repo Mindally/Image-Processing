@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>081260_00009_ir.png</filename>
+  <pair_id>081260_00009</pair_id>
+  <modality>ir</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>1</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1118</xmin>
+      <ymin>97</ymin>
+      <xmax>1249</xmax>
+      <ymax>331</ymax>
+    </bndbox>
+  </object>
+</annotation>

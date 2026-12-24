@@ -1,0 +1,1 @@
+В эту папку нужно поместить датасет LLVIP с гитхаба: https://github.com/bupt-ai-cz/LLVIP

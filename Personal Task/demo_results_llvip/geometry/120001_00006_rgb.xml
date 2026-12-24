@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>120001_00006_rgb.png</filename>
+  <pair_id>120001_00006</pair_id>
+  <modality>rgb</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>618.02024361</xmin>
+      <ymin>794.41484991</ymin>
+      <xmax>688.81594590</xmax>
+      <ymax>991.70774196</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>687.53671726</xmin>
+      <ymin>839.99942279</ymin>
+      <xmax>761.75126251</xmax>
+      <ymax>987.14928467</ymax>
+    </bndbox>
+  </object>
+</annotation>

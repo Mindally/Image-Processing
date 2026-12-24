@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>200019_rgb.png</filename>
+  <pair_id>200019</pair_id>
+  <modality>rgb</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1139</xmin>
+      <ymin>268</ymin>
+      <xmax>1242</xmax>
+      <ymax>624</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>765</xmin>
+      <ymin>190</ymin>
+      <xmax>902</xmax>
+      <ymax>517</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>657</xmin>
+      <ymin>200</ymin>
+      <xmax>785</xmax>
+      <ymax>515</ymax>
+    </bndbox>
+  </object>
+</annotation>

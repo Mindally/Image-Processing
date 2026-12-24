@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+  <filename>090616_00001_rgb.png</filename>
+  <pair_id>090616_00001</pair_id>
+  <modality>rgb</modality>
+  <size>
+    <width>1280</width>
+    <height>1024</height>
+    <depth>3</depth>
+  </size>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>604.31753357</xmin>
+      <ymin>76.67171512</ymin>
+      <xmax>740.39411865</xmax>
+      <ymax>317.00373109</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>821.51634795</xmin>
+      <ymin>218.57494051</ymin>
+      <xmax>881.33201598</xmax>
+      <ymax>388.43800782</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>887.15865629</xmin>
+      <ymin>163.55124087</ymin>
+      <xmax>955.66227690</xmax>
+      <ymax>380.71538331</ymax>
+    </bndbox>
+  </object>
+  <object>
+    <name>person</name>
+    <truncated>0</truncated>
+    <difficult>1</difficult>
+    <occluded>0</occluded>
+    <track_id />
+    <bndbox>
+      <xmin>1136.21329678</xmin>
+      <ymin>390.40333588</ymin>
+      <xmax>1234.64208736</xmax>
+      <ymax>662.59117797</ymax>
+    </bndbox>
+  </object>
+</annotation>
